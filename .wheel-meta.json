@@ -1,21 +1,23 @@
 {
   "wheel_id": 89,
+  "structure": "wheel",
   "slug": "afb-vc-111",
-  "project": "adelaide-finance-broker-buyer-tips-av-111",
-  "parent_t1_ref": "afb-vc-001",
+  "project": "adelaide-finance-broker-buyer-tips-c4274c9b33f4f8679e711fc86c36",
+  "parent_t1_ref": "afb-vc-151",
   "node_role": "feeder",
   "money_target": "adelaidefinancebroker.com.au",
   "primary_kw": "adelaide finance broker buyer tips",
-  "intended_url": "https://adelaide-finance-broker-buyer-tips-av-111.onrender.com/",
+  "intended_url": "https://sitesau.github.io/afb-vc-111/",
+  "writeback_nonce": "391c72e57e2d0450",
   "links": [
     {
-      "target_url": "https://adelaide-finance-broker-av-150.onrender.com/",
+      "target_url": "https://sitesau.github.io/afb-vc-151/",
       "anchor": "adelaide finance broker",
       "rel": "follow"
     },
     {
-      "target_url": "https://adelaide-finance-broker-av-150.onrender.com/",
-      "anchor": "adelaide finance broker",
+      "target_url": "https://sitesau.github.io/afb-vc-112/",
+      "anchor": "adelaide finance broker how to choose",
       "rel": "follow"
     }
   ]
